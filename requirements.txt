@@ -1,0 +1,28 @@
+﻿# Frontend
+streamlit
+
+# Data processing and machine learning
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn
+
+# NLP and semantic analysis
+sentence-transformers
+nltk
+
+# Resume processing
+PyMuPDF
+python-docx
+
+# Speech processing
+faster-whisper
+soundfile
+
+# Database
+# SQLite is included in Python.
+
+# Visualisation
+plotly
+
+# Utilities
+python-dotenv
